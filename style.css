@@ -251,17 +251,38 @@ html {
 
     section table {
         width: 100%;
-        font-size: 14px;
+        display: block;
+        overflow-x: auto;
+        white-space: normal;
+        font-size: 13px;
     }
 
     section table th,
     section table td {
         padding: 10px;
+        min-width: 110px;
     }
 
 
     #video iframe {
         height: 220px;
     }
+
+    /* Tampilan daftar pustaka di HP */
+    #referensi ol,
+    #referensi ul {
+    padding-left: 25px;
+     }
+
+    #referensi li {
+    overflow-wrap: anywhere;
+    word-break: normal;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+    #referensi a {
+    overflow-wrap: anywhere;
+}
 }
 
