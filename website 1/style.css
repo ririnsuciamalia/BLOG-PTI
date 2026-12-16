@@ -1,0 +1,267 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+    background-color: #edf3e9;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    color: #ffffff;
+}
+
+nav {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    life-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 5px 8px;
+
+}
+
+nav ul li a {
+    display:inline-block;
+    text-decoration: none;
+    color:#365b3b;
+    font-weight:bold;
+    padding: 10px 18px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #365b3b;
+    color:white;
+    box-shadow: 0 3px 8px rgba(54, 91, 59, 0.2);
+}
+
+
+section {
+    width: 90%;
+    max-width: 900px;
+    margin : 30px auto;
+    padding: 25px;
+    box-sizing: border-box;
+    background-color: #365b3b;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+section h2 {
+    color: white;
+    font-size: 25px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #a9c49d;
+    padding-bottom: 10px;
+}
+
+section h3 {
+    color: #e4efdf;
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+section p {
+    font-family: Cambria, Georgia, serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: white;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+section ul,
+section ol {
+    padding-left: 30px;
+    margin: 15px 0;
+    text-align: left;
+}
+
+section li {
+    padding-left: 5px;
+    margin-bottom: 12px;
+    line-height: 1.8;
+    color: white;
+}
+
+section table {
+    width: 90%;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background-color: #ffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+section table th {
+    background-color: #6b8d4c !important;
+    color: white !important;
+    padding: 15px;
+    text-align: center;
+}
+
+section table td {
+    padding: 15px;
+    text-align: left;
+    border: 1px solid  #52794d;
+    color: #444;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #365b3b, #72966b);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    border-radius: 0 0 35px 35px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+}
+
+header p {
+    margin-top: 15px;
+    font-size: 17px;
+    color: #edf5e9;
+    line-height: 1.6;
+}
+
+
+#video {
+    text-align: center;
+}
+
+#video iframe {
+    width: 100%;
+    max-width: 700px;
+    height: 395px;
+    border:none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    margin: 20px auto;
+
+}
+
+
+#biodata {
+    width: 90%;
+    max-width: 700px;
+    margin: 35px auto;
+    padding: 25px 30px;
+    background-color: #eaf2e6;
+    border-left:  6px solid #52794d;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(54, 91, 59, 0.10);
+}
+
+#biodata h2 {
+    color: #365b3b;
+    text-align: center;
+    border-bottom: 2px solid #a9c49d;
+    padding-bottom: 12px;
+}
+
+#biodata p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 10px 0;
+    text-align: left;
+}
+
+footer {
+    background: linear-gradient(135deg, #365b3b, #72966b);
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 50px;
+    border-radius: 25px 25px 0 0;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+@media screen and (max-width: 768px) {
+
+    header {
+         padding: 50px 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    nav ul li {
+        margin: 4px;
+    }
+
+    nav ul li a {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    section {
+        width: 95%;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    section table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    section table th,
+    section table td {
+        padding: 10px;
+    }
+
+
+    #video iframe {
+        height: 220px;
+    }
+}
+
