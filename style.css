@@ -4,7 +4,7 @@
 }
 
 body {
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     margin: 0;
     padding: 0;
     background-color: #edf3e9;
@@ -138,7 +138,7 @@ section table td {
 }
 
 header {
-    background: linear-gradient(135deg, #365b3b, #72966b);
+    background: linear-gradient(135deg, #507756, #72966b);
     color: white;
     text-align: center;
     padding: 80px 20px;
@@ -160,6 +160,16 @@ header p {
     line-height: 1.6;
 }
 
+header nav {
+    background-color: white;
+    width: 100%;
+    margin: 20px 0;
+    padding: 15px 5px;
+    text-align: center;
+    border-radius: 30px;
+    box-sizing: border-box;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
 
 #video {
     text-align: center;
