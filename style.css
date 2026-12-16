@@ -16,13 +16,8 @@ a {
     color: #ffffff;
 }
 
-
-
 nav {
     background-color: white;
-    width: calc(100% + 40px);
-    margin-left: -20px;
-    margin-right: -20px;
     padding: 15px;
     text-align: center;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
@@ -81,12 +76,12 @@ section h2 {
     color: white;
     font-size: 25px;
     margin-bottom: 15px;
-    border-bottom: 2px solid #ffffff;
+    border-bottom: 2px solid #a9c49d;
     padding-bottom: 10px;
 }
 
 section h3 {
-    color: #ffffff;
+    color: #e4efdf;
     font-size: 20px;
     margin-top: 25px;
 }
@@ -239,23 +234,13 @@ html {
         font-size: 15px;
     }
 
-    nav ul {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        flex-wrap: nowrap;
-        gap: 2px;
-
     nav ul li {
-        display: block;
-        margin: 0;
-    
+        margin: 4px;
     }
 
     nav ul li a {
-        padding: 10px 8px;
-        font-size: 13px;
-        white-space: nowrap;
+        padding: 8px 12px;
+        font-size: 14px;
     }
 
     section {
@@ -296,7 +281,7 @@ html {
     margin-bottom: 15px;
 }
 
-    #referensi a {
+#referensi a {
     overflow-wrap: anywhere;
 }
 }
