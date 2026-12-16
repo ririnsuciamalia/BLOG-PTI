@@ -275,20 +275,20 @@ html {
         margin: 20px auto;
     }
 
-
+    
     section table {
-    width: 100%;
-    margin: 25px auto;
-    border-collapse: collapse;
-    table-layout: fixed;
-   }
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        table-layout: auto;
+        white-space: nowrap;
+    }
 
     section table th,
     section table td {
-    width: auto;
-    padding: 15px;
-    box-sizing: border-box;
-   }
+        min-width: 130px;
+    }
 
 
     #video iframe {
