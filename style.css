@@ -247,13 +247,23 @@ html {
         font-size: 15px;
     }
 
+     nav ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: nowrap;
+        gap: 5px;
+    }
+
     nav ul li {
-        margin: 4px;
+        display: block;
+        margin: 0;
     }
 
     nav ul li a {
-        padding: 8px 12px;
-        font-size: 14px;
+        padding: 10px 8px;
+        font-size: 13px;
+        white-space: nowrap;
     }
 
     section {
@@ -294,7 +304,7 @@ html {
     margin-bottom: 15px;
 }
 
-#referensi a {
+    #referensi a {
     overflow-wrap: anywhere;
 }
 
