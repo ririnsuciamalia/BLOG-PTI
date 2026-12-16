@@ -123,8 +123,8 @@ section table {
 }
 
 section table th {
-    background-color: #6b8d4c !important;
-    color: white !important;
+    background-color: #6b8d4c;
+    color: white;
     padding: 15px;
     text-align: center;
 }
@@ -277,8 +277,8 @@ html {
 
 
     section table {
-    width: 100% !important;
-    margin: 25px auto !important;
+    width: 100%;
+    margin: 25px auto;
     border-collapse: collapse;
     table-layout: fixed;
    }
