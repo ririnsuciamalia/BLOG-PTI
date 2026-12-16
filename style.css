@@ -266,31 +266,30 @@ html {
         font-size: 11px !important;
         padding: 9px 5px !important;
         white-space: nowrap !important;
-    }
-}
-
+   }
+      
+   
     section {
         width: 95%;
         padding: 20px;
         margin: 20px auto;
     }
-
-
-
-    section table {
-    width: 100% !important;
-    margin: 25px auto !important;
-    border-collapse: collapse;
-    table-layout: fixed;
-   }
+   
+   
+   section table {
+        width: 100%;
+        display: block;
+        overflow-x: auto;
+        white-space: normal;
+        font-size: 13px;
+    }
 
     section table th,
     section table td {
-    width: auto;
-    padding: 15px;
-    box-sizing: border-box;
-   }
-
+        padding: 10px;
+        min-width: 110px;
+    }
+}
 
     #video iframe {
         height: 220px;
